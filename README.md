@@ -25,7 +25,7 @@ Project Title: Night Coding Marathon
 Night Coding Marathon is a full-stack interview preparation web application built using React, Express, and MongoDB. It allows users to sign up, log in, create interview preparation sessions, choose preset tracks such as MERN, DSA, Java, Python, and AI, and practice generated interview questions inside a protected dashboard.
 
 GitHub Repository:
-https://github.com/vivekshri1212/NIGHT-CODING-MARATHON
+https://github.com/safiullah84/prep-master-AI.git
 ```
 
 ## Project Screenshots
